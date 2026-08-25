@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../consolidation/schemas/project-meta.schema.json",
+  "commands": {
+    "build": null,
+    "reason": "The portfolio layer does not guess commands for heterogeneous upstream projects.",
+    "smoke": null,
+    "status": "command-not-configured",
+    "test": null
+  },
+  "language": [
+    "MATLAB/Objective-C"
+  ],
+  "license": null,
+  "name": "wave-gpr-main",
+  "notes": [
+    "The source checkout remains the provenance and update source for this snapshot.",
+    "Consolidation improvements are represented by the flat category layout, provenance metadata, and shared validation contracts.",
+    "License names and terms must be verified from the copied project files; this exporter does not infer a license."
+  ],
+  "origin_url": null,
+  "schema_version": "1.0",
+  "snapshot": {
+    "category": "01-computational-pde-and-scientific-computing",
+    "copied_bytes": 105666,
+    "copied_files": 16,
+    "date": "2026-08-25",
+    "excluded_directories": [
+      "wave_equation_kriging/code/cos_ring_pos/datasets",
+      "wave_equation_kriging/code/mix/datasets"
+    ],
+    "excluded_files": [],
+    "folder": "wave-gpr-main",
+    "kind": "independent-code-snapshot",
+    "skipped_symlinks": [],
+    "source_checkout_preserved": true,
+    "source_level_changes": false,
+    "topic": "wave-equation-gaussian-process-inversion"
+  },
+  "source_path": "01-computational-pde-and-scientific-computing/wave-equation-gaussian-process-inversion/wave-gpr-main",
+  "status": "archive"
+}
